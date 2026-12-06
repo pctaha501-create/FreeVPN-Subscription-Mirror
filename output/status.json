@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-05T20:40:08.722487+00:00",
+  "updated_at_utc": "2026-12-06T07:46:27.270320+00:00",
   "source": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
-  "nodes": 1788,
+  "nodes": 1729,
   "validation": "URI scheme and minimum-count validation only; upstream performs its own connectivity tests",
   "warning": "Public third-party nodes; not a private VPN server; no guarantee of availability or censorship resistance"
 }
